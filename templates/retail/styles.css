@@ -1,0 +1,478 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #ffffff;
+    --text: #222222;
+    --text-light: #777777;
+    --accent: #9a8a78;
+    --sand: #f8f5f2;
+    --dark: #1a1a1a;
+    --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    color: var(--text);
+    background-color: var(--bg);
+}
+
+h1, h2, h3, .logo, .sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.sub {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Announcement Bar */
+.announcement {
+    background-color: var(--sand);
+    padding: 10px 0;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* Header */
+.header {
+    padding: 30px 0;
+    background-color: var(--bg);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 32px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.menu-toggle .line {
+    width: 30px;
+    height: 1px;
+    background-color: var(--text);
+}
+
+/* Buttons */
+.btn-minimal {
+    display: inline-block;
+    padding: 15px 35px;
+    border: 1px solid var(--text);
+    text-decoration: none;
+    color: var(--text);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: var(--transition);
+}
+
+.btn-minimal:hover {
+    background-color: var(--text);
+    color: var(--bg);
+}
+
+.btn-dark {
+    display: inline-block;
+    padding: 18px 45px;
+    background-color: var(--dark);
+    color: var(--bg);
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-dark:hover {
+    background-color: var(--accent);
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 65%;
+    height: 100%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    background-color: var(--bg);
+    padding: 80px;
+    max-width: 600px;
+    margin-left: 5%;
+}
+
+.hero h1 {
+    font-size: 72px;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+    display: block;
+    font-style: italic;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: var(--text-light);
+}
+
+/* Lookbook Gallery */
+.lookbook {
+    padding: 120px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-title h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 300px;
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.gallery-item.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-item.medium {
+    grid-column: span 2;
+}
+
+.gallery-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(26, 26, 26, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.gallery-item .overlay span {
+    color: var(--bg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 14px;
+    transform: translateY(20px);
+    transition: var(--transition);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1;
+}
+
+.gallery-item:hover .overlay span {
+    transform: translateY(0);
+}
+
+/* About */
+.about {
+    padding: 120px 0;
+    background-color: var(--sand);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.about-text h2 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.value strong {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.value p {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.about-image img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+/* Highlights */
+.highlights {
+    padding: 120px 0;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    text-align: center;
+}
+
+.product-img {
+    background-color: #f9f9f9;
+    margin-bottom: 25px;
+    height: 400px;
+    overflow: hidden;
+}
+
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.product-card:hover img {
+    transform: scale(1.03);
+}
+
+.product-info h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.category {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--text-light);
+    letter-spacing: 1px;
+}
+
+.price {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* Inquiry */
+.inquiry {
+    padding: 120px 0;
+}
+
+.inquiry-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.inquiry-content h2 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.inquiry-form .form-group {
+    margin-bottom: 20px;
+}
+
+.inquiry-form input, .inquiry-form select, .inquiry-form textarea {
+    width: 100%;
+    padding: 15px 0;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    font-family: inherit;
+    font-size: 16px;
+    background: transparent;
+    outline: none;
+    transition: var(--transition);
+}
+
+.inquiry-form input:focus, .inquiry-form select:focus, .inquiry-form textarea:focus {
+    border-bottom-color: var(--text);
+}
+
+/* Footer */
+.footer {
+    padding: 100px 0 60px;
+    border-top: 1px solid #eee;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 40px;
+}
+
+.footer-social a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .hero-image {
+        width: 100%;
+        opacity: 0.3;
+    }
+    
+    .hero-content {
+        margin-left: 0;
+        padding: 40px;
+        background-color: transparent;
+    }
+    
+    .about-grid, .inquiry-wrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-top, .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+    }
+}

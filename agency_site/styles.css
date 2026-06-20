@@ -1,0 +1,28 @@
+/* Custom Styles for ZeroToWeb */
+
+:root {
+    --indigo-600: #4f46e5;
+}
+
+/* Smooth scroll offset for navbar */
+html {
+    scroll-padding-top: 80px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+header h1, header p, header div {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+header p { animation-delay: 0.2s; opacity: 0; }
+header div { animation-delay: 0.4s; opacity: 0; }
+
+/* Custom form focus */
+input:focus, select:focus {
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}

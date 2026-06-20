@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO STRATEGY: Customize the fields below for each client. -->
+    
+    <!-- GOOGLE & GLOBAL SEARCH -->
+    <title>The Golden Fork | Artisanal Dining & Local Flavors</title>
+    <meta name="description" content="Experience the finest artisanal dining in the heart of the city. Fresh, local ingredients meets modern culinary art at The Golden Fork.">
+    
+    <!-- NAVER & SOCIAL MEDIA (Open Graph) 
+         Naver heavily uses Open Graph tags for rich results.
+         Replace 'content' values with the client's specific business data. -->
+    <meta property="og:title" content="The Golden Fork | Artisanal Dining & Local Flavors">
+    <meta property="og:description" content="Experience the finest artisanal dining. Book your table today.">
+    <meta property="og:image" content="https://your-domain.com/assets/og-image.jpg"> <!-- Important for Naver/Kakao shares -->
+    <meta property="og:url" content="https://thegoldenfork.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">The Golden<span>Fork</span></div>
+            <ul class="nav-links">
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href="#reservation" class="btn-primary">Book Table</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Where Every Plate<span>Tells a Story</span></h1>
+                <p>Artisanal ingredients, seasonal menus, and an atmosphere that invites you to stay a while.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn-primary">View Menu</a>
+                    <a href="#reservation" class="btn-secondary">Reservations</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features / Highlights -->
+    <section class="highlights">
+        <div class="container">
+            <div class="grid">
+                <div class="highlight-card">
+                    <div class="icon">🌿</div>
+                    <h3>Farm to Table</h3>
+                    <p>We partner with local farmers to bring the freshest seasonal produce to your plate every day.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="icon">🍷</div>
+                    <h3>Curated Wines</h3>
+                    <p>Our sommelier has selected the perfect pairings from the world's most renowned vineyards.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="icon">✨</div>
+                    <h3>Evening Glow</h3>
+                    <p>Enjoy our ambient lighting and warm hospitality for an unforgettable evening out.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">From Our Kitchen</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="starters">Starters</button>
+                <button class="tab-btn" data-tab="mains">Mains</button>
+                <button class="tab-btn" data-tab="desserts">Desserts</button>
+            </div>
+            
+            <div class="menu-grid active" id="starters">
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Truffle Arancini</h4>
+                        <p>Crispy risotto balls, black truffle oil, parmesan, and roasted garlic aioli.</p>
+                    </div>
+                    <span class="price">$14</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Burrata & Heirloom Tomato</h4>
+                        <p>Creamy burrata, colorful heirlooms, basil pesto, and aged balsamic glaze.</p>
+                    </div>
+                    <span class="price">$16</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Grilled Octopus</h4>
+                        <p>Smoked paprika, chorizo, fingerling potatoes, and lemon salsa verde.</p>
+                    </div>
+                    <span class="price">$18</span>
+                </div>
+            </div>
+
+            <div class="menu-grid" id="mains">
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Pan-Seared Sea Bass</h4>
+                        <p>Saffron risotto, asparagus, and a delicate lemon butter sauce.</p>
+                    </div>
+                    <span class="price">$32</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Braised Short Rib</h4>
+                        <p>Slow-cooked beef, creamy polenta, roasted root vegetables, and red wine jus.</p>
+                    </div>
+                    <span class="price">$36</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Wild Mushroom Pappardelle</h4>
+                        <p>Hand-cut pasta, forest mushrooms, thyme, and a light cream sauce.</p>
+                    </div>
+                    <span class="price">$26</span>
+                </div>
+            </div>
+
+            <div class="menu-grid" id="desserts">
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Deconstructed Tiramisu</h4>
+                        <p>Espresso-soaked ladyfingers, mascarpone mousse, and cocoa dust.</p>
+                    </div>
+                    <span class="price">$12</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>Molten Lava Cake</h4>
+                        <p>Rich dark chocolate, salted caramel center, and vanilla bean gelato.</p>
+                    </div>
+                    <span class="price">$14</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Location -->
+    <section id="hours" class="hours-location">
+        <div class="container">
+            <div class="grid">
+                <div class="hours">
+                    <h2 class="section-title">Opening Hours</h2>
+                    <ul class="hours-list">
+                        <li><span>Monday - Thursday</span> <span>11:00 AM - 10:00 PM</span></li>
+                        <li><span>Friday - Saturday</span> <span>11:00 AM - 11:30 PM</span></li>
+                        <li><span>Sunday</span> <span>10:00 AM - 9:00 PM (Brunch until 3 PM)</span></li>
+                    </ul>
+                </div>
+                <div class="location">
+                    <h2 class="section-title">Find Us</h2>
+                    <p class="address">123 Culinary Way, Gastronomy District<br>New York, NY 10001</p>
+                    <div class="map-placeholder">
+                        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&q=80&w=800" alt="Map Location">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation -->
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <div class="reservation-box">
+                <h2 class="section-title">Book Your Table</h2>
+                <p>We recommend booking at least 24 hours in advance for weekend dining.</p>
+                <form class="reservation-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Guests</label>
+                            <select id="guests">
+                                <option value="1">1 Person</option>
+                                <option value="2" selected>2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5+">5+ People</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary w-full">Request Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">The Golden<span>Fork</span></div>
+                    <p>Crafting memories through food since 2018.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Golden Fork. Designed by ZeroToWeb.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
