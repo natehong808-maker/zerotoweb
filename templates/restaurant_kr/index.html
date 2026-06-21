@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 네이버 검색 최적화 (Naver Search Advisor) -->
+    <title>한옥 가배 | 전통의 멋과 커피의 향이 어우러지는 곳</title>
+    <meta name="description" content="종로의 조용한 골목에 위치한 한옥 가배입니다. 엄선된 원두로 내린 커피와 전통 디저트를 고즈넉한 한옥에서 즐겨보세요.">
+    <meta name="keywords" content="한옥카페, 종로카페, 전통디저트, 스페셜티커피, 분위기좋은카페">
+    
+    <!-- Open Graph (Naver, KakaoTalk 공유 시 노출) -->
+    <meta property="og:title" content="한옥 가배 | 종로 고즈넉한 한옥 카페">
+    <meta property="og:description" content="전통과 현대가 만나는 곳, 한옥 가배로 초대합니다.">
+    <meta property="og:image" content="https://your-domain.com/assets/og-image-kr.jpg">
+    <meta property="og:url" content="https://hanokgabae.co.kr">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="한옥 가배">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">한옥<span>가배</span></div>
+            <ul class="nav-links">
+                <li><a href="#menu">메뉴</a></li>
+                <li><a href="#about">소개</a></li>
+                <li><a href="#hours">이용안내</a></li>
+                <li><a href="#payment" class="btn-primary">선결제/예약</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>전통의 깊이를<span>담은 한 잔</span></h1>
+                <p>세월의 흔적이 묻어나는 한옥에서 장인의 손길로 완성된 스페셜티 커피를 경험하세요.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn-primary">메뉴 보기</a>
+                    <a href="#payment" class="btn-secondary">예약하기</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features / Highlights -->
+    <section class="highlights">
+        <div class="container">
+            <div class="grid">
+                <div class="highlight-card">
+                    <div class="icon">☕</div>
+                    <h3>엄선된 원두</h3>
+                    <p>매일 아침 직접 로스팅한 신선한 원두만을 사용하여 최상의 커피 맛을 보장합니다.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="icon">🏯</div>
+                    <h3>고즈넉한 공간</h3>
+                    <p>100년 된 한옥을 정성껏 복원하여, 도심 속에서도 자연과 여유를 느낄 수 있습니다.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="icon">🍱</div>
+                    <h3>수제 디저트</h3>
+                    <p>우리나라 전통 식재료를 현대적으로 재해석한 한옥 가배만의 시그니처 디저트입니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">추천 메뉴</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="coffee">커피</button>
+                <button class="tab-btn" data-tab="tea">차</button>
+                <button class="tab-btn" data-tab="desserts">디저트</button>
+            </div>
+            
+            <div class="menu-grid active" id="coffee">
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>가배차 (시그니처)</h4>
+                        <p>진한 에스프레소와 부드러운 수제 크림이 어우러진 아인슈페너</p>
+                    </div>
+                    <span class="price">7,500원</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>핸드드립 블렌드</h4>
+                        <p>산뜻한 산미와 견과류의 고소함이 조화로운 오늘의 드립 커피</p>
+                    </div>
+                    <span class="price">6,500원</span>
+                </div>
+            </div>
+
+            <div class="menu-grid" id="tea">
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>제주 영귤차</h4>
+                        <p>제주산 영귤의 싱그러움을 담은 따뜻한 수제 청차</p>
+                    </div>
+                    <span class="price">7,000원</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>하동 우전 녹차</h4>
+                        <p>어린 찻잎을 정성껏 덖어낸 은은하고 깊은 맛의 프리미엄 녹차</p>
+                    </div>
+                    <span class="price">8,000원</span>
+                </div>
+            </div>
+
+            <div class="menu-grid" id="desserts">
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>인절미 티라미수</h4>
+                        <p>고소한 콩가루와 부드러운 마스카포네 치즈의 달콤한 만남</p>
+                    </div>
+                    <span class="price">8,500원</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-info">
+                        <h4>흑임자 개성주악</h4>
+                        <p>쫀득한 주악 위에 고소한 흑임자 크림을 올린 전통 간식</p>
+                    </div>
+                    <span class="price">4,500원</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section (Localization: KakaoBank) -->
+    <section id="payment" class="payment">
+        <div class="container">
+            <div class="payment-box">
+                <h2 class="section-title">간편 선결제 및 예약</h2>
+                <p>예약금 입금 확인 후 예약이 확정됩니다. 입금 후 카카오톡으로 성함을 남겨주세요.</p>
+                
+                <div class="bank-info">
+                    <div class="bank-details">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/KakaoBank_Logo.png/800px-KakaoBank_Logo.png" alt="카카오뱅크" class="bank-logo">
+                        <p class="account-number">카카오뱅크 <span>3333-01-2345678</span></p>
+                        <p class="account-owner">예금주: 한옥가배 (홍길동)</p>
+                    </div>
+                    <div class="payment-btns">
+                        <a href="#" class="btn-kakaopay">카카오페이 송금하기</a>
+                        <a href="#" class="btn-toss">토스로 송금하기</a>
+                    </div>
+                    <p class="payment-note">* 계좌번호를 클릭하면 복사됩니다.</p>
+                </div>
+
+                <form class="reservation-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">성함</label>
+                            <input type="text" id="name" placeholder="입금자명" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">연락처</label>
+                            <input type="tel" id="phone" placeholder="010-0000-0000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">예약 희망 일시</label>
+                            <input type="datetime-local" id="date" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary w-full">예약 신청하기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Location -->
+    <section id="hours" class="hours-location">
+        <div class="container">
+            <div class="grid">
+                <div class="hours">
+                    <h2 class="section-title">영업 시간</h2>
+                    <ul class="hours-list">
+                        <li><span>평일 (월-금)</span> <span>10:00 - 21:00</span></li>
+                        <li><span>주말 (토-일)</span> <span>10:00 - 22:00</span></li>
+                        <li><span>라스트 오더</span> <span>마감 30분 전</span></li>
+                    </ul>
+                </div>
+                <div class="location">
+                    <h2 class="section-title">오시는 길</h2>
+                    <p class="address">서울특별시 종로구 삼청로 123<br>경복궁역 5번 출구 도보 10분</p>
+                    <div class="map-placeholder">
+                        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&q=80&w=800" alt="지도">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating KakaoTalk Button -->
+    <a href="https://pf.kakao.com/_XXXXX" target="_blank" class="kakao-floating-btn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/KakaoTalk_logo.svg/1200px-KakaoTalk_logo.svg.png" alt="카카오톡 상담">
+        <span>톡 상담</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">한옥<span>가배</span></div>
+                    <p>전통의 가치를 잇는 공간, 한옥 가배입니다.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#">인스타그램</a>
+                    <a href="#">네이버 블로그</a>
+                    <a href="#">카카오톡 채널</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 한옥 가배. Designed by ZeroToWeb.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
